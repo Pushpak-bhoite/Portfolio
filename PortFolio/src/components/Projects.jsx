@@ -37,9 +37,12 @@ const Projects = () => {
             variants={itemVariants}
             key={index}>
             <Card image={project.image}
+              images={project.images}
               title={project.title}
               subtitle={project.subtitle}
-              link="#" />
+              tags={project.tags}
+              demo={project.demo}
+              github={project.github} />
           </motion.div>
         ))}
       </motion.div>

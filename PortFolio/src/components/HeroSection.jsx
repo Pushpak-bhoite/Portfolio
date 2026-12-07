@@ -1,6 +1,6 @@
 import React from 'react'
 import { PROFILE } from "../constants"
-import profilePic from "../assets/Pushpak_PortFolioIMG2.jpg"
+import profilePic from "../assets/projects/profile-pic.jpg"
 import { motion } from 'framer-motion'
 
 // import profilePic from "../assets/Pushpak_PortFolioIMG2.jpg"
@@ -9,7 +9,7 @@ const HeroSection = () => {
         <>
             <div className='relative flex min-h-screen items-end justify-center' id="hero">
                 <motion.img src={profilePic} alt={PROFILE.name} className="absolute inset-0 
-        z-10  h-full w-full object-cover "
+        z-10  h-full w-full object-cover object-top "
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: 1 }}
