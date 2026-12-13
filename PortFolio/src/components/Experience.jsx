@@ -13,11 +13,11 @@ const Experience = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5 }}
                         viewport={{ once: true }}
-                        className='flex flex-col rounded-xl bg-gradient-to-b from-zinc-900 to-zinc-950 p-6 lg:flex-row lg:gap-8'>
-                        <p className='mb-2 text-sm font-semibold text-yellow-400 lg:w-1/4'>{exp.year}</p>
+                        className='flex flex-col rounded-xl border border-stone-200 bg-white p-6 shadow-lg shadow-stone-200/50 lg:flex-row lg:gap-8 dark:border-transparent dark:bg-gradient-to-b dark:from-zinc-900 dark:to-zinc-950 dark:shadow-none'>
+                        <p className='mb-2 text-sm font-semibold text-amber-600 lg:w-1/4 dark:text-yellow-400'>{exp.year}</p>
                         <div className='lg:w-3/4'>
                             <h3 className='text-2xl font-semibold'>{exp.role}</h3>
-                            <p className='mb-4 text-stone-400'>{exp.company}</p>
+                            <p className='mb-4 text-stone-500 dark:text-stone-400'>{exp.company}</p>
                             <ul className='mb-4 list-disc space-y-2 pl-5 text-sm leading-relaxed'>
                                 {exp.points.map((point, i) => (
                                     <li key={i}>{point}</li>
@@ -25,7 +25,7 @@ const Experience = () => {
                             </ul>
                             <div className='flex flex-wrap gap-2'>
                                 {exp.technologies.map((tech) => (
-                                    <span key={tech} className='rounded-full border border-white/30 px-2 py-0.5 text-xs'>{tech}</span>
+                                    <span key={tech} className='rounded-full border border-stone-300 px-2 py-0.5 text-xs dark:border-white/30'>{tech}</span>
                                 ))}
                             </div>
                         </div>

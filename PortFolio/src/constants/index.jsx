@@ -52,7 +52,7 @@ export const PROFILE = {
 export const ABOUT = {
   text1: "I build scalable backends and AI-powered products",
   text2:
-    "Hello! I'm Pushpak Bhoite, a Software Engineer with 2.9+ years of experience building scalable backend services, web applications, and AI-powered solutions. I work with Python, FastAPI, Django, React.js, PostgreSQL, REST APIs and microservices, along with Generative AI technologies including LLMs, RAG, LangChain, LangGraph and MCP. I enjoy turning complex problems into reliable, well-tested systems that are fast, maintainable, and genuinely useful.",
+    "Hello! I'm Pushpak Bhoite, a Software Engineer with 3 years of experience building scalable backend services, web applications, and AI-powered solutions. I work with Python, FastAPI, Django, React.js, PostgreSQL, REST APIs and microservices, along with Generative AI technologies including LLMs, RAG, LangChain, LangGraph and MCP. I enjoy turning complex problems into reliable, well-tested systems that are fast, maintainable, and genuinely useful.",
 };
 
 export const EXPERIENCES = [
@@ -164,7 +164,7 @@ export const SKILLS = [
     experience: "2+ years",
   },
   {
-    icon: <FaPlug className="text-4xl lg:text-6xl text-white" />,
+    icon: <FaPlug className="text-4xl lg:text-6xl text-stone-900 dark:text-white" />,
     name: "MCP",
     experience: "1+ year",
   },
@@ -174,7 +174,7 @@ export const SKILLS = [
     experience: "2+ years",
   },
   {
-    icon: <TbBrandNextjs className="text-4xl lg:text-6xl text-white" />,
+    icon: <TbBrandNextjs className="text-4xl lg:text-6xl text-stone-900 dark:text-white" />,
     name: "Next.js",
     experience: "1+ year",
   },

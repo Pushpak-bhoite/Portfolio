@@ -5,9 +5,9 @@ const Card = ({ image, images = [], title, category, subtitle, highlights = [], 
     const [active, setActive] = useState(image)
 
     return (
-        <div className="flex flex-col gap-8 rounded-2xl border border-white/10 bg-gradient-to-b from-zinc-900 to-zinc-950 p-4 lg:flex-row-reverse lg:items-center lg:p-8">
+        <div className="flex flex-col gap-8 rounded-2xl border border-stone-200 bg-white p-4 shadow-lg shadow-stone-200/50 lg:flex-row-reverse lg:items-center lg:p-8 dark:border-white/10 dark:bg-gradient-to-b dark:from-zinc-900 dark:to-zinc-950 dark:shadow-none">
             <div className="lg:w-3/5">
-                <div className="overflow-hidden rounded-xl border border-white/10 bg-black">
+                <div className="overflow-hidden rounded-xl border border-stone-200 bg-stone-100 dark:border-white/10 dark:bg-black">
                     <img className="aspect-video w-full object-contain transition-transform duration-500 hover:scale-[1.02]" src={active} alt={title} />
                 </div>
                 {images.length > 1 && (
@@ -22,12 +22,12 @@ const Card = ({ image, images = [], title, category, subtitle, highlights = [], 
                 )}
             </div>
 
-            <div className="text-white lg:w-2/5">
-                {category && <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-yellow-400">{category}</p>}
+            <div className="text-stone-900 lg:w-2/5 dark:text-white">
+                {category && <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-amber-600 dark:text-yellow-400">{category}</p>}
                 <h3 className="mb-4 text-3xl font-bold lg:text-4xl">{title}</h3>
-                <p className="mb-4 text-stone-300">{subtitle}</p>
+                <p className="mb-4 text-stone-600 dark:text-stone-300">{subtitle}</p>
                 {highlights.length > 0 && (
-                    <ul className="mb-6 list-disc space-y-2 pl-5 text-sm leading-relaxed text-stone-300">
+                    <ul className="mb-6 list-disc space-y-2 pl-5 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
                         {highlights.map((point, i) => (
                             <li key={i}>{point}</li>
                         ))}
@@ -36,7 +36,7 @@ const Card = ({ image, images = [], title, category, subtitle, highlights = [], 
                 {tags.length > 0 && (
                     <div className="mb-6 flex flex-wrap gap-2">
                         {tags.map((tag) => (
-                            <span key={tag} className="rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs">{tag}</span>
+                            <span key={tag} className="rounded-full border border-stone-300 bg-stone-100 px-3 py-1 text-xs dark:border-white/20 dark:bg-white/5">{tag}</span>
                         ))}
                     </div>
                 )}
@@ -50,7 +50,7 @@ const Card = ({ image, images = [], title, category, subtitle, highlights = [], 
                         )}
                         {github && (
                             <a href={github} target="_blank" rel="noopener noreferrer"
-                                className="flex items-center gap-2 rounded-lg border border-white/30 px-5 py-2 text-sm font-semibold transition hover:bg-white/10">
+                                className="flex items-center gap-2 rounded-lg border border-stone-300 px-5 py-2 text-sm font-semibold transition hover:bg-stone-100 dark:border-white/30 dark:hover:bg-white/10">
                                 <FaGithub /> GitHub
                             </a>
                         )}

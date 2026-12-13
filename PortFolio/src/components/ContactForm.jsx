@@ -84,7 +84,7 @@ const ContactForm = () => {
             placeholder="name"
             onChange={handleChange}
             className="mb-8 w-full appearance-none rounded-lg border 
-            border-gray-900 bg-transparent px-3 py-2 text-sm
+            border-stone-300 bg-white px-3 py-2 text-sm dark:border-gray-900 dark:bg-transparent
             focus:border-gray-400 focus:outline-none"
           />
           {errors.name && (
@@ -101,7 +101,7 @@ const ContactForm = () => {
             placeholder="Email "
             onChange={handleChange}
             className="mb-8 w-full appearance-none rounded-lg border
-            border-gray-900 bg-transparent px-3 py-2 text-sm
+            border-stone-300 bg-white px-3 py-2 text-sm dark:border-gray-900 dark:bg-transparent
             focus:border-gray-400 focus:outline-none"
           />
           {errors.email && (
@@ -118,7 +118,7 @@ const ContactForm = () => {
             placeholder="Message"
             onChange={handleChange}
             className="mb-8 w-full appearance-none rounded-lg border 
-            border-gray-900 bg-transparent px-3 py-2 text-sm
+            border-stone-300 bg-white px-3 py-2 text-sm dark:border-gray-900 dark:bg-transparent
             focus:border-gray-400 focus:outline-none"
             rows={"4"}
           />

@@ -21,7 +21,7 @@ const Skills = () => {
                 whileInView={'visible'}
                 variants={containerVariants}
                 viewport={{ once: true }}
-                className='mx-2 flex flex-col rounded-xl bg-gradient-to-b from-zinc-900 to-zinc-950 px-4 py-10 lg:px-20 '>
+                className='mx-2 flex flex-col rounded-xl border border-stone-200 bg-white px-4 py-10 shadow-lg shadow-stone-200/50 lg:px-20 dark:border-transparent dark:bg-gradient-to-b dark:from-zinc-900 dark:to-zinc-950 dark:shadow-none'>
                 {SKILLS.map((skill, index) => (
                     <motion.div key={index}
                     variants={itemVariants}

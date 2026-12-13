@@ -8,7 +8,7 @@ const Footer = () => {
     <div className='mb-8 mt-20'>
         <div className='flex items-center justify-center'>
             <figure>
-                <img src={logo} alt="logo" width={200} className='mb-2' />
+                <img src={logo} alt="logo" width={200} className='mb-2 invert dark:invert-0' />
                 <div className='mb-10 h-3 w-12 bg-yellow-400 '></div>
             </figure>
         </div>
@@ -19,7 +19,7 @@ const Footer = () => {
                 </a>
             ))}
         </div>
-        <p className='mt-8 text-center text-sm tracking-wide text-gray-400'>
+        <p className='mt-8 text-center text-sm tracking-wide text-stone-500 dark:text-gray-400'>
             &copy;compileTab. All rights reserved
         </p>
     </div>

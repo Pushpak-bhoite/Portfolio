@@ -15,7 +15,7 @@ const App = () => {
   return (
     <>
       
- <main className="overflow-hidden  bg-black tracking-tighter text-gray-200 antialiased">
+ <main className="overflow-hidden bg-stone-50 tracking-tighter text-stone-800 antialiased transition-colors duration-300 dark:bg-black dark:text-gray-200">
          <Navbar />
          <HeroSection />
          <About />
