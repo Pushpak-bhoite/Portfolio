@@ -23,7 +23,7 @@ const App = () => {
          <Projects />
          <Skills />
          <AchievementShowcase />
-         <Testimonials />
+         {/* <Testimonials /> */}
          <ContactForm />
          <Footer />
        </main>

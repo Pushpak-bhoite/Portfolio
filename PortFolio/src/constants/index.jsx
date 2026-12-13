@@ -87,8 +87,14 @@ export const EXPERIENCES = [
 export const PROJECTS = [
   {
     title: "AssetWatch",
+    category: "AI-Powered Infrastructure Monitoring",
     subtitle:
-      "Real-time monitoring platform for website uptime and infrastructure health. Tracks HTTP/HTTPS, DNS, TCP/Port and SSL monitors with live dashboards, analytics, role-based access, and Beacon - a RAG-powered AI assistant for anomaly detection and root-cause insights.",
+      "Real-time monitoring platform for website uptime and infrastructure health, with live dashboards, analytics and an AI assistant that explains what went wrong.",
+    highlights: [
+      "Monitors websites, servers and services (HTTP/HTTPS, DNS, TCP/Port, SSL) with failure detection and incident tracking.",
+      "Beacon AI assistant built with RAG, LangChain and Qdrant for context-aware diagnostics and remediation tips.",
+      "Live updates over WebSockets, role-based access, Celery background checks, fully containerized with Docker.",
+    ],
     image: assetwatchDashboard1,
     images: [
       assetwatchDashboard1,
@@ -98,17 +104,23 @@ export const PROJECTS = [
       assetwatchMonitorDetails1,
       assetwatchBeacon,
     ],
-    tags: ["React", "TypeScript", "FastAPI", "WebSockets", "RAG", "ShadcnUI"],
+    tags: ["Python", "FastAPI", "PostgreSQL", "LangChain", "Qdrant", "Celery", "Docker", "React", "TypeScript"],
     demo: "https://assetwatch-frontend.bhoitepushpak6.workers.dev",
     github: "https://github.com/Pushpak-bhoite/assetwatch-frontend",
   },
   {
     title: "Multi-Agent AI Researcher",
+    category: "Multi-Agent GenAI System",
     subtitle:
-      "AI research pipeline where specialised agents search the web (Tavily), read the best source, write a structured report, and a critic agent scores and reviews it.",
+      "Give it a topic and a team of AI agents researches the web, writes a structured report, and critiques its own work.",
+    highlights: [
+      "3+ specialised agents orchestrated with LangGraph for web search, content analysis and report generation.",
+      "Dedicated critic agent scores each report, highlights strengths and suggests improvements.",
+      "MCP integration connects the agents to external tools and data sources.",
+    ],
     image: multiAgent1,
     images: [multiAgent1, multiAgent2],
-    tags: ["Python", "LangChain", "LangGraph", "OpenAI", "Tavily", "React"],
+    tags: ["Python", "LangGraph", "LangChain", "OpenAI", "MCP", "FastAPI", "Tavily", "React"],
     demo: "https://multi-agent-research-frontend.bhoitepushpak6.workers.dev",
     github: "https://github.com/Pushpak-bhoite/multi-agent-research-backend",
   },
@@ -118,16 +130,42 @@ export const SKILLS = [
   {
     icon: <SiPython className="text-4xl lg:text-6xl text-yellow-400" />,
     name: "Python",
-    experience: "2+ years",
+    experience: "3+ years",
   },
   {
     icon: <SiFastapi className="text-4xl lg:text-6xl text-teal-500" />,
     name: "FastAPI",
-    experience: "2+ years",
+    experience: "3+ years",
+  },
+    {
+    icon: <BiLogoPostgresql className="text-4xl lg:text-6xl text-sky-700" />,
+    name: "PostgreSQL",
+    experience: "3+ years",
   },
   {
     icon: <SiDjango className="text-4xl lg:text-6xl text-green-700" />,
     name: "Django",
+    experience: "1+ year",
+  },
+    {
+    icon: <FaNodeJs className="text-4xl lg:text-6xl text-green-600" />,
+    name: "Node.js",
+    experience: "2+ years",
+  },
+
+    {
+    icon: <FaLink className="text-4xl lg:text-6xl text-emerald-400" />,
+    name: "LangChain",
+    experience: "2+ years",
+  },
+  {
+    icon: <FaDiagramProject className="text-4xl lg:text-6xl text-indigo-400" />,
+    name: "LangGraph",
+    experience: "2+ years",
+  },
+  {
+    icon: <FaPlug className="text-4xl lg:text-6xl text-white" />,
+    name: "MCP",
     experience: "1+ year",
   },
   {
@@ -140,20 +178,11 @@ export const SKILLS = [
     name: "Next.js",
     experience: "1+ year",
   },
-  {
-    icon: <FaNodeJs className="text-4xl lg:text-6xl text-green-600" />,
-    name: "Node.js",
-    experience: "2+ years",
-  },
-  {
-    icon: <BiLogoPostgresql className="text-4xl lg:text-6xl text-sky-700" />,
-    name: "PostgreSQL",
-    experience: "1+ year",
-  },
+
   {
     icon: <DiRedis className="text-4xl lg:text-6xl text-red-600" />,
     name: "Redis",
-    experience: "1+ year",
+    experience: "2+ years",
   },
   {
     icon: <FaDatabase className="text-4xl lg:text-6xl text-rose-500" />,
@@ -164,22 +193,8 @@ export const SKILLS = [
     icon: <SiRabbitmq className="text-4xl lg:text-6xl text-orange-500" />,
     name: "RabbitMQ",
     experience: "1+ year",
-  },
-  {
-    icon: <FaLink className="text-4xl lg:text-6xl text-emerald-400" />,
-    name: "LangChain",
-    experience: "1+ year",
-  },
-  {
-    icon: <FaDiagramProject className="text-4xl lg:text-6xl text-indigo-400" />,
-    name: "LangGraph",
-    experience: "1+ year",
-  },
-  {
-    icon: <FaPlug className="text-4xl lg:text-6xl text-white" />,
-    name: "MCP",
-    experience: "6+ months",
-  },
+  }
+
 ];
 
 export const ACHIEVEMENT = {

@@ -1,7 +1,6 @@
 import React from 'react'
 import { PROJECTS } from '../constants'
 import Card from './Card.jsx'
-import { MdOpacity } from 'react-icons/md'
 import { motion } from 'framer-motion'
 
 
@@ -31,18 +30,12 @@ const Projects = () => {
         whileInView='visible'
         variants={containerVariants}
         viewport={{ once: true }}
-        className='flex flex-wrap justify-center py-8 '>
+        className='mx-auto flex max-w-7xl flex-col gap-12 px-4 py-12'>
         {PROJECTS.map((project, index) => (
           <motion.div
             variants={itemVariants}
             key={index}>
-            <Card image={project.image}
-              images={project.images}
-              title={project.title}
-              subtitle={project.subtitle}
-              tags={project.tags}
-              demo={project.demo}
-              github={project.github} />
+            <Card {...project} />
           </motion.div>
         ))}
       </motion.div>
