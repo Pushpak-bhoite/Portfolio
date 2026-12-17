@@ -20,7 +20,7 @@ const Footer = () => {
             ))}
         </div>
         <p className='mt-8 text-center text-sm tracking-wide text-stone-500 dark:text-gray-400'>
-            &copy;compileTab. All rights reserved
+            &copy; {new Date().getFullYear()} Pushpak Bhoite. All rights reserved.
         </p>
     </div>
   )
