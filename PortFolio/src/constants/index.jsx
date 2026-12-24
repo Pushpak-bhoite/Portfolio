@@ -9,6 +9,7 @@ import {
   FaDiagramProject,
   FaDatabase,
   FaPlug,
+  FaChartLine,
 } from "react-icons/fa6";
 
 import { RiReactjsLine } from "react-icons/ri";
@@ -104,7 +105,7 @@ export const PROJECTS = [
       assetwatchMonitorDetails1,
       assetwatchBeacon,
     ],
-    tags: ["Python", "FastAPI", "PostgreSQL", "LangChain", "Qdrant", "Celery", "Docker", "React", "TypeScript"],
+    tags: ["Python", "FastAPI", "PostgreSQL", "LangChain", "Qdrant", "Langfuse", "Celery", "Docker", "React", "TypeScript"],
     demo: "https://assetwatch-frontend.bhoitepushpak6.workers.dev",
     github: "https://github.com/Pushpak-bhoite/assetwatch-frontend",
   },
@@ -120,7 +121,7 @@ export const PROJECTS = [
     ],
     image: multiAgent1,
     images: [multiAgent1, multiAgent2],
-    tags: ["Python", "LangGraph", "LangChain", "OpenAI", "MCP", "FastAPI", "Tavily", "React"],
+    tags: ["Python", "LangGraph", "LangChain", "OpenAI", "MCP", "Langfuse", "FastAPI", "Tavily", "React"],
     demo: "https://multi-agent-research-frontend.bhoitepushpak6.workers.dev",
     github: "https://github.com/Pushpak-bhoite/multi-agent-research-backend",
   },
@@ -166,6 +167,11 @@ export const SKILLS = [
   {
     icon: <FaPlug className="text-4xl lg:text-6xl text-stone-900 dark:text-white" />,
     name: "MCP",
+    experience: "1+ year",
+  },
+  {
+    icon: <FaChartLine className="text-4xl lg:text-6xl text-pink-500" />,
+    name: "Langfuse",
     experience: "1+ year",
   },
   {
