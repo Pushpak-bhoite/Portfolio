@@ -10,11 +10,26 @@ import {
   FaDatabase,
   FaPlug,
   FaChartLine,
+  FaMagnifyingGlass,
 } from "react-icons/fa6";
 
 import { RiReactjsLine } from "react-icons/ri";
 import { TbBrandNextjs } from "react-icons/tb";
-import { SiPython, SiFastapi, SiDjango, SiRabbitmq } from "react-icons/si";
+import {
+  SiPython,
+  SiFastapi,
+  SiDjango,
+  SiDocker,
+  SiKubernetes,
+  SiGit,
+  SiMeta,
+  SiOpenai,
+  SiGooglecloud,
+  SiTypescript,
+  SiPytest,
+  SiCelery,
+  SiGraphql,
+} from "react-icons/si";
 import { DiRedis } from "react-icons/di";
 import { FaNodeJs } from "react-icons/fa";
 import { BiLogoPostgresql } from "react-icons/bi";
@@ -53,7 +68,7 @@ export const PROFILE = {
 export const ABOUT = {
   text1: "I build scalable backends and AI-powered products",
   text2:
-    "Hello! I'm Pushpak Bhoite, a Software Engineer with 3 years of experience building scalable backend services, web applications, and AI-powered solutions. I work with Python, FastAPI, Django, React.js, PostgreSQL, REST APIs and microservices, along with Generative AI technologies including LLMs, RAG, LangChain, LangGraph and MCP. I enjoy turning complex problems into reliable, well-tested systems that are fast, maintainable, and genuinely useful.",
+    "Hello! I'm Pushpak Bhoite, a Software Engineer with 3+ years of experience building scalable backend services, web applications, and AI-powered solutions. I work with Python, FastAPI, Django, React.js, PostgreSQL, REST APIs and microservices, along with Generative AI technologies including LLMs, RAG, LangChain, LangGraph and MCP. I enjoy turning complex problems into reliable, well-tested systems that are fast, maintainable, and genuinely useful.",
 };
 
 export const EXPERIENCES = [
@@ -129,78 +144,60 @@ export const PROJECTS = [
 
 export const SKILLS = [
   {
-    icon: <SiPython className="text-4xl lg:text-6xl text-yellow-400" />,
-    name: "Python",
-    experience: "3+ years",
+    category: "LLMs & Agents",
+    description: "Agentic workflows, tool use & observability",
+    skills: [
+      { icon: <FaLink className="text-emerald-400" />, name: "LangChain", experience: "3+ years", core: true },
+      { icon: <FaDiagramProject className="text-indigo-400" />, name: "LangGraph", experience: "3+ years", core: true },
+      { icon: <SiOpenai className="text-stone-900 dark:text-white" />, name: "OpenAI / LLM APIs", experience: "3+ years" },
+      { icon: <FaPlug className="text-violet-500" />, name: "MCP", experience: "3+ years" },
+      { icon: <FaChartLine className="text-pink-500" />, name: "Langfuse", experience: "3+ years" },
+      { icon: <SiGooglecloud className="text-blue-500" />, name: "Vertex AI", experience: "2+ years" },
+    ],
   },
   {
-    icon: <SiFastapi className="text-4xl lg:text-6xl text-teal-500" />,
-    name: "FastAPI",
-    experience: "3+ years",
-  },
-    {
-    icon: <BiLogoPostgresql className="text-4xl lg:text-6xl text-sky-700" />,
-    name: "PostgreSQL",
-    experience: "3+ years",
-  },
-  {
-    icon: <SiDjango className="text-4xl lg:text-6xl text-green-700" />,
-    name: "Django",
-    experience: "1+ year",
-  },
-    {
-    icon: <FaNodeJs className="text-4xl lg:text-6xl text-green-600" />,
-    name: "Node.js",
-    experience: "2+ years",
-  },
-
-    {
-    icon: <FaLink className="text-4xl lg:text-6xl text-emerald-400" />,
-    name: "LangChain",
-    experience: "2+ years",
+    category: "RAG & Vector Search",
+    description: "Retrieval pipelines & embeddings",
+    skills: [
+      { icon: <FaMagnifyingGlass className="text-amber-500" />, name: "RAG", experience: "3+ years", core: true },
+      { icon: <FaDatabase className="text-rose-500" />, name: "Qdrant", experience: "3+ years" },
+      { icon: <BiLogoPostgresql className="text-indigo-500" />, name: "pgvector", experience: "1+ year" },
+      { icon: <SiMeta className="text-blue-500" />, name: "FAISS", experience: "1+ year" },
+    ],
   },
   {
-    icon: <FaDiagramProject className="text-4xl lg:text-6xl text-indigo-400" />,
-    name: "LangGraph",
-    experience: "2+ years",
+    category: "Backend",
+    description: "APIs, services & testing",
+    skills: [
+      { icon: <SiPython className="text-yellow-400" />, name: "Python", experience: "3+ years", core: true },
+      { icon: <SiFastapi className="text-teal-500" />, name: "FastAPI", experience: "3+ years", core: true },
+      { icon: <SiDjango className="text-green-700 dark:text-green-500" />, name: "Django", experience: "2+ years" },
+      { icon: <SiGraphql className="text-pink-600" />, name: "REST & GraphQL", experience: "2+ years" },
+      { icon: <SiCelery className="text-lime-600" />, name: "Celery", experience: "1+ year" },
+      { icon: <SiPytest className="text-sky-600" />, name: "PyTest", experience: "2+ years" },
+    ],
   },
   {
-    icon: <FaPlug className="text-4xl lg:text-6xl text-stone-900 dark:text-white" />,
-    name: "MCP",
-    experience: "1+ year",
+    category: "Frontend",
+    description: "Modern web apps & JavaScript",
+    skills: [
+      { icon: <RiReactjsLine className="text-cyan-400" />, name: "React", experience: "2+ years", core: true },
+      { icon: <SiTypescript className="text-blue-600" />, name: "TypeScript", experience: "1+ year" },
+      { icon: <TbBrandNextjs className="text-stone-900 dark:text-white" />, name: "Next.js", experience: "1+ year" },
+      { icon: <FaNodeJs className="text-green-600" />, name: "Node.js", experience: "2+ years" },
+    ],
   },
   {
-    icon: <FaChartLine className="text-4xl lg:text-6xl text-pink-500" />,
-    name: "Langfuse",
-    experience: "1+ year",
+    category: "Data & DevOps",
+    description: "Databases, caching, containers & version control",
+    skills: [
+      { icon: <BiLogoPostgresql className="text-sky-700 dark:text-sky-500" />, name: "PostgreSQL", experience: "3+ years", core: true },
+      { icon: <DiRedis className="text-red-600" />, name: "Redis", experience: "2+ years" },
+      { icon: <SiDocker className="text-sky-500" />, name: "Docker", experience: "2+ years" },
+      { icon: <SiKubernetes className="text-blue-600" />, name: "Kubernetes", experience: "1+ year" },
+      { icon: <SiGit className="text-orange-600" />, name: "Git", experience: "3+ years" },
+    ],
   },
-  {
-    icon: <RiReactjsLine className="text-4xl lg:text-6xl text-cyan-400" />,
-    name: "React",
-    experience: "2+ years",
-  },
-  {
-    icon: <TbBrandNextjs className="text-4xl lg:text-6xl text-stone-900 dark:text-white" />,
-    name: "Next.js",
-    experience: "1+ year",
-  },
-
-  {
-    icon: <DiRedis className="text-4xl lg:text-6xl text-red-600" />,
-    name: "Redis",
-    experience: "2+ years",
-  },
-  {
-    icon: <FaDatabase className="text-4xl lg:text-6xl text-rose-500" />,
-    name: "QdrantDB",
-    experience: "1+ year",
-  },
-  {
-    icon: <SiRabbitmq className="text-4xl lg:text-6xl text-orange-500" />,
-    name: "RabbitMQ",
-    experience: "1+ year",
-  }
-
 ];
 
 export const ACHIEVEMENT = {
