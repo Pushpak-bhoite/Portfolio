@@ -4,6 +4,7 @@ import { FaGithub, FaArrowUpRightFromSquare, FaChevronLeft, FaChevronRight, FaXm
 
 const Lightbox = ({ gallery, index, setIndex, onClose, title }) => {
     const touchStartX = useRef(null)
+    const rootRef = useRef(null)
     const count = gallery.length
 
     const prev = useCallback(() => setIndex((i) => (i - 1 + count) % count), [count, setIndex])
@@ -24,6 +25,31 @@ const Lightbox = ({ gallery, index, setIndex, onClose, title }) => {
         }
     }, [onClose, prev, next])
 
+    useEffect(() => {
+        const el = rootRef.current
+        const request = el.requestFullscreen || el.webkitRequestFullscreen
+        const onFsChange = () => {
+            if (!(document.fullscreenElement || document.webkitFullscreenElement)) onClose()
+        }
+        document.addEventListener('fullscreenchange', onFsChange)
+        document.addEventListener('webkitfullscreenchange', onFsChange)
+
+        // iPhone Safari has no element fullscreen; the fixed overlay is the fallback there
+        if (request && !(document.fullscreenElement || document.webkitFullscreenElement)) {
+            Promise.resolve(request.call(el))
+                .then(() => screen.orientation?.lock?.('landscape'))
+                .catch(() => {})
+        }
+
+        return () => {
+            document.removeEventListener('fullscreenchange', onFsChange)
+            document.removeEventListener('webkitfullscreenchange', onFsChange)
+            screen.orientation?.unlock?.()
+            if (document.fullscreenElement) document.exitFullscreen().catch(() => {})
+            else if (document.webkitFullscreenElement) document.webkitExitFullscreen?.()
+        }
+    }, [onClose])
+
     const onTouchStart = (e) => { touchStartX.current = e.touches[0].clientX }
     const onTouchEnd = (e) => {
         if (touchStartX.current === null) return
@@ -33,7 +59,7 @@ const Lightbox = ({ gallery, index, setIndex, onClose, title }) => {
     }
 
     return createPortal(
-        <div className="fixed inset-0 z-[100] flex flex-col bg-black/95 text-white" role="dialog" aria-modal="true" onClick={onClose}>
+        <div ref={rootRef} className="fixed inset-0 z-[100] flex h-[100dvh] w-screen flex-col bg-black text-white" role="dialog" aria-modal="true" onClick={onClose}>
             <div className="flex items-center justify-between p-3 sm:p-4">
                 <span className="text-sm text-stone-300">{index + 1} / {count}</span>
                 <button type="button" aria-label="Close" onClick={onClose}
