@@ -44,6 +44,7 @@ import assetwatchMonitorDetails2 from "../assets/projects/assetwatch-monitor-det
 import assetwatchBeacon from "../assets/projects/assetwatch-beacon-AI-bot.png";
 import multiAgent1 from "../assets/projects/multi-agent-1.png";
 import multiAgent2 from "../assets/projects/multi-agent-2.png";
+import multiAgent3 from "../assets/projects/multi-agent-3.png";
 
 import user1 from "../assets/profile-pictures/user1.jpg";
 import user2 from "../assets/profile-pictures/user2.jpg";
@@ -135,7 +136,7 @@ export const PROJECTS = [
       "MCP integration connects the agents to external tools and data sources.",
     ],
     image: multiAgent1,
-    images: [multiAgent1, multiAgent2],
+    images: [multiAgent1, multiAgent2, multiAgent3],
     tags: ["Python", "LangGraph", "LangChain", "OpenAI", "MCP", "Langfuse", "FastAPI", "Tavily", "React"],
     demo: "https://multi-agent-research-frontend.bhoitepushpak6.workers.dev",
     github: "https://github.com/Pushpak-bhoite/multi-agent-research-backend",
